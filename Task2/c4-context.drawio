@@ -1,0 +1,109 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram id="c4-context-medikamente" name="C4 Context MVP">
+    <mxGraphModel dx="1898" dy="1462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=18;fontStyle=1;" value="C4 Context. Целевая архитектура MVP Медикаменте" vertex="1">
+          <mxGeometry height="40" width="650" x="60" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Пациент&lt;br&gt;Записывается на прием, получает&amp;nbsp;&lt;div&gt;уведомления, смотрит свои данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="80" x="130" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="reception" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Ресепшен&lt;br&gt;Видит записи и напоминает пациентам" vertex="1">
+          <mxGeometry height="120" width="80" x="140" y="287.5" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Медицинский специалист&lt;br&gt;Работает с приемом и меддокументами" vertex="1">
+          <mxGeometry height="120" width="90" x="1220" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="accounting" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="Бухгалтерия / кассир&lt;br&gt;Работает с оплатами и 1С" vertex="1">
+          <mxGeometry height="120" width="90" x="1470" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;" value="Система Медикаменте MVP" vertex="1">
+          <mxGeometry height="827.5" width="760" x="290" y="62.5" as="geometry" />
+        </mxCell>
+        <mxCell id="client-portal" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontColor=#000000;" value="Клиентский портал&lt;br&gt;Запись на прием, просмотр своих данных, подтверждение записи" vertex="1">
+          <mxGeometry height="90" width="220" x="72.5" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="reception-portal" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontColor=#000000;" value="Портал ресепшена&lt;br&gt;Работа с расписанием и напоминаниями" vertex="1">
+          <mxGeometry height="80" width="220" x="72.5" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="api-gateway" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontColor=#000000;" value="API Gateway&lt;br&gt;Единая точка входа, TLS, rate limit, проверка токенов" vertex="1">
+          <mxGeometry height="90" width="210" x="492.5" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="iam" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontColor=#000000;" value="IAM / RBAC / ABAC&lt;br&gt;Роли, атрибуты, проверка владельца patient_id" vertex="1">
+          <mxGeometry height="90" width="210" x="492.5" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontColor=#000000;" value="Audit / Monitoring&lt;br&gt;Аудит доступа, алерты, нетипичные действия" vertex="1">
+          <mxGeometry height="90" width="210" x="77.5" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontColor=#000000;" value="CRM и сервис записи&lt;br&gt;Пациенты, записи, статусы, связи с врачами" vertex="1">
+          <mxGeometry height="90" width="245" x="475" y="542.5" as="geometry" />
+        </mxCell>
+        <mxCell id="med-storage" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontColor=#000000;" value="Защищенное хранилище документов&lt;br&gt;Медкарты, анализы, договоры, теги данных" vertex="1">
+          <mxGeometry height="90" width="245" x="475" y="692.5" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontColor=#000000;" value="Privacy/Data Governance слой&lt;br&gt;Классификация, теги, маскирование, Data Lineage" vertex="1">
+          <mxGeometry height="90" width="245" x="60" y="692.5" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontColor=#000000;" value="Аналитический слой&lt;br&gt;BI, ML, AI только через обезличенные/разрешенные данные" vertex="1">
+          <mxGeometry height="85" width="245" x="60" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="boundary" source="client-portal" style="endArrow=block;html=1;rounded=0;" target="api-gateway" value="запросы API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="boundary" source="reception-portal" style="endArrow=block;html=1;rounded=0;" target="api-gateway" value="запросы API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="boundary" source="api-gateway" style="endArrow=block;html=1;rounded=0;" target="iam" value="авторизация">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="boundary" source="api-gateway" style="endArrow=block;html=1;rounded=0;" target="crm" value="записи и пациенты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="boundary" source="crm" style="endArrow=block;html=1;rounded=0;" target="med-storage" value="меддокументы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="boundary" source="privacy" style="endArrow=block;html=1;rounded=0;" target="med-storage" value="теги и политики">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="boundary" source="api-gateway" style="endArrow=block;html=1;rounded=0;" target="audit" value="события">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="boundary" source="privacy" style="endArrow=block;html=1;rounded=0;" target="analytics" value="разрешенные витрины">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontColor=#000000;" value="Лаборатория анализов&lt;br&gt;Внешний API" vertex="1">
+          <mxGeometry height="80" width="190" x="1170" y="307.5" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontColor=#000000;" value="Платежный шлюз&lt;br&gt;Оплаты, статусы, чеки" vertex="1">
+          <mxGeometry height="80" width="190" x="1170" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="one-c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontColor=#000000;" value="1С&lt;br&gt;Бухгалтерия, ККМ, ТМЦ" vertex="1">
+          <mxGeometry height="80" width="190" x="1170" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="patient" style="endArrow=block;html=1;rounded=0;" target="client-portal" value="запись, ЛК">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="reception" style="endArrow=block;html=1;rounded=0;" target="reception-portal" value="работа с записью">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="lab" style="endArrow=block;html=1;rounded=0;" target="api-gateway" value="результаты анализов">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="crm" style="endArrow=block;html=1;rounded=0;" target="payment" value="оплата">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="payment" style="endArrow=block;html=1;rounded=0;" target="one-c" value="сверка и учет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="doctor" style="endArrow=block;html=1;rounded=0;" target="med-storage" value="данные приема">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="accounting" style="endArrow=block;html=1;rounded=0;" target="one-c" value="платежи">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
