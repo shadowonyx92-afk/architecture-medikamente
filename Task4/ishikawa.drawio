@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram id="ishikawa-medikamente" name="Ishikawa">
+    <mxGraphModel dx="1543" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="effect" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=16;fontColor=#000000;" value="Риск снижения производительности и сбоев при миграции Медикаменте" vertex="1">
+          <mxGeometry height="90" width="330" x="980" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="spine" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#666666;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="425" as="sourcePoint" />
+            <mxPoint x="980" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontColor=#000000;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="40" width="210" x="165" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-edge" edge="1" parent="1" source="infra" style="endArrow=none;html=1;rounded=0;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="120" as="sourcePoint" />
+            <mxPoint x="470" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra-items" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;fontColor=#000000;" value="Один физический сервер в офисе&lt;br&gt;Файловый режим 1С&lt;br&gt;Нет отдельного тестового контура&lt;br&gt;Ограниченный запас мощности&lt;br&gt;Backup может быть не проверен" vertex="1">
+          <mxGeometry height="105" width="310" x="100" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontColor=#000000;" value="Данные" vertex="1">
+          <mxGeometry height="40" width="210" x="420" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="integration" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontColor=#000000;" value="Интеграции" vertex="1">
+          <mxGeometry height="40" width="210" x="700" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="integration-edge" edge="1" parent="1" source="integration" style="endArrow=none;html=1;rounded=0;strokeWidth=2;strokeColor=#d6b656;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="815" y="120" as="sourcePoint" />
+            <mxPoint x="850" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integration-items" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;fontColor=#000000;" value="1С связана с ККМ через TCP/IP и OLE&lt;br&gt;Будет API лаборатории&lt;br&gt;Нужно связать портал, CRM и платежный шлюз&lt;br&gt;Риск разных источников правды&lt;br&gt;Нет контрактных тестов" vertex="1">
+          <mxGeometry height="120" width="330" x="780" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="process" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontColor=#000000;" value="Процессы" vertex="1">
+          <mxGeometry height="40" width="210" x="210" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="process-edge" edge="1" parent="1" source="process" style="endArrow=none;html=1;rounded=0;strokeWidth=2;strokeColor=#9673a6;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="335" y="700" as="sourcePoint" />
+            <mxPoint x="520" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="process-items" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;fontColor=#000000;" value="Много ручной работы&lt;br&gt;Двойной учет в Excel и 1С&lt;br&gt;Нет формального владельца данных&lt;br&gt;Нет регламента отката&lt;br&gt;Не описаны критичные сценарии приема" vertex="1">
+          <mxGeometry height="105" width="360" x="130" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="people" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontColor=#000000;" value="Персонал" vertex="1">
+          <mxGeometry height="40" width="210" x="545" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="people-edge" edge="1" parent="1" source="people" style="endArrow=none;html=1;rounded=0;strokeWidth=2;strokeColor=#b85450;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="700" as="sourcePoint" />
+            <mxPoint x="720" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="people-items" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=12;fontColor=#000000;" value="IT-отдел всего 3 человека&lt;br&gt;Технический директор совмещает роль архитектора&lt;br&gt;Сотрудники привыкли к Excel&lt;br&gt;Нужна поддержка врачей, ресепшена и бухгалтерии&lt;br&gt;Риск обхода новой системы" vertex="1">
+          <mxGeometry height="120" width="360" x="500" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="security" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontColor=#000000;" value="Безопасность" vertex="1">
+          <mxGeometry height="40" width="210" x="880" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="security-edge" edge="1" parent="1" source="security" style="endArrow=none;html=1;rounded=0;strokeWidth=2;strokeColor=#d79b00;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="700" as="sourcePoint" />
+            <mxPoint x="930" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security-items" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;fontColor=#000000;" value="Нет аудита действий с файлами&lt;br&gt;Доступ ограничен в основном доменной учеткой&lt;br&gt;Нет RBAC/ABAC по медицинским данным&lt;br&gt;Нет DLP и контроля выгрузок&lt;br&gt;Риск утечки при миграции и тестах" vertex="1">
+          <mxGeometry height="120" width="360" x="870" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="b4uwwgrtntzyP7aQmYnS-1" edge="1" parent="1" source="data" style="endArrow=none;html=1;rounded=0;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="124" as="sourcePoint" />
+            <mxPoint x="680" y="424" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data-items" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;fontColor=#000000;" value="Excel, PDF, JPG и сканы без единого формата&lt;br&gt;Дубли пациентов&lt;br&gt;Нет тегирования чувствительных данных&lt;br&gt;Нет Data Lineage&lt;br&gt;Риск потери связей пациент-договор-анализ" vertex="1">
+          <mxGeometry height="120" width="330" x="430" y="135" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
